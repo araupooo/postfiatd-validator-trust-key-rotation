@@ -1,0 +1,3 @@
+scripts/vendor/
+scripts/outputs/run_all.log
+__pycache__/

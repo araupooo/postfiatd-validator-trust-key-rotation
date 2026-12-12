@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Postfiatd Validator Trust and Key-Rotation Evidence Pack</title>
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.5}code{background:#eee;padding:.1em .3em;border-radius:.25em}</style>
+</head><body>
+<h1>Postfiatd Validator Trust and Key-Rotation Evidence Pack</h1>
+<p>Pinned postfiatd commit <code>0085a1ff885d6a446369cf73a4430f75af22be55</code>.
+7 manifest template fields, 6 manifest dispositions, 9 validator-list
+dispositions, 148 deterministic harness cases (real Ed25519, byte-exact
+canonical manifest serialization, all case digests distinct).</p>
+<ul>
+<li><a href="trust-report.md">Trust report (claims T1-T24)</a></li>
+<li><a href="validator-trust-inventory.md">Validator trust inventory</a></li>
+<li><a href="claim-evidence-index.md">Claim-to-evidence index</a></li>
+<li><a href="PERMALINKS.md">Permalinks</a></li>
+<li><a href="fresh-clone-repro.md">Fresh-clone reproduction</a></li>
+<li><a href="scripts/outputs/trust_harness.log">Trust harness log (unedited)</a></li>
+<li><a href="scripts/outputs/extract_inventory.log">Extractor log (unedited)</a></li>
+<li><a href="scripts/outputs/SHA256SUMS">SHA-256 manifest</a></li>
+</ul>
+<p>Reproduce: <code>cd scripts &amp;&amp; sh run_all.sh --verify-digests</code></p>
+</body></html>
