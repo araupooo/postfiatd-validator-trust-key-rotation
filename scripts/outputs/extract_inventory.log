@@ -1,0 +1,9 @@
+extract_inventory pinned=0085a1ff885d6a446369cf73a4430f75af22be55
+manifest_template_fields 7
+manifest_dispositions 6
+list_dispositions 9
+publisher_statuses 4
+constants 6
+config_sections 11
+function_anchors 19
+extract_inventory: ALL CHECKS PASSED

@@ -1,0 +1,427 @@
+{
+  "config_sections": [
+    {
+      "line": 88,
+      "macro": "SECTION_VALIDATORS_FILE",
+      "section": "validators_file"
+    },
+    {
+      "line": 90,
+      "macro": "SECTION_VALIDATOR_KEYS",
+      "section": "validator_keys"
+    },
+    {
+      "line": 91,
+      "macro": "SECTION_VALIDATOR_KEY_REVOCATION",
+      "section": "validator_key_revocation"
+    },
+    {
+      "line": 92,
+      "macro": "SECTION_VALIDATOR_LIST_KEYS",
+      "section": "validator_list_keys"
+    },
+    {
+      "line": 93,
+      "macro": "SECTION_VALIDATOR_LIST_SITES",
+      "section": "validator_list_sites"
+    },
+    {
+      "line": 94,
+      "macro": "SECTION_VALIDATOR_LIST_THRESHOLD",
+      "section": "validator_list_threshold"
+    },
+    {
+      "line": 95,
+      "macro": "SECTION_VALIDATORS",
+      "section": "validators"
+    },
+    {
+      "line": 96,
+      "macro": "SECTION_VALIDATOR_TOKEN",
+      "section": "validator_token"
+    },
+    {
+      "line": 97,
+      "macro": "SECTION_VALIDATOR_EXCLUSIONS",
+      "section": "validator_exclusions"
+    },
+    {
+      "line": 98,
+      "macro": "SECTION_VALIDATOR_EXCLUSIONS_SOURCES",
+      "section": "validator_exclusions_sources"
+    },
+    {
+      "line": 99,
+      "macro": "SECTION_VALIDATOR_EXCLUSIONS_INTERVAL",
+      "section": "validator_exclusions_interval"
+    }
+  ],
+  "constants": [
+    {
+      "file": "src/xrpld/app/misc/Manifest.h",
+      "line": 283,
+      "name": "defaultMaxUntrustedManifests",
+      "value": "1000"
+    },
+    {
+      "file": "src/xrpld/overlay/detail/ManifestMessages.h",
+      "line": 19,
+      "name": "maxManifestBatchCount",
+      "value": "500"
+    },
+    {
+      "file": "src/xrpld/overlay/detail/ManifestMessages.h",
+      "line": 20,
+      "name": "maxManifestBatchBytes",
+      "value": "512 * 1024"
+    },
+    {
+      "file": "src/xrpld/overlay/detail/ManifestMessages.h",
+      "line": 24,
+      "name": "maxManifestBytes",
+      "value": "512"
+    },
+    {
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 269,
+      "name": "supportedListVersions",
+      "value": "1, 2"
+    },
+    {
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 272,
+      "name": "maxSupportedBlobs",
+      "value": "5"
+    }
+  ],
+  "function_anchors": [
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 54,
+      "name": "deserializeManifest"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 196,
+      "name": "Manifest::verify"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 236,
+      "name": "Manifest::revoked(seq)"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 393,
+      "name": "ManifestCache::applyManifest"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 311,
+      "name": "ManifestCache::getSigningKey"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/Manifest.cpp",
+      "line": 264,
+      "name": "loadValidatorToken"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 139,
+      "name": "ValidatorList::load"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 403,
+      "name": "parseBlobs(json)"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1001,
+      "name": "ValidatorList::applyLists"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1144,
+      "name": "ValidatorList::applyList"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1376,
+      "name": "ValidatorList::verify"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1845,
+      "name": "calculateQuorum"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1938,
+      "name": "updateTrusted"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1077,
+      "name": "updatePublisherList"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorSite.cpp",
+      "line": 419,
+      "name": "ValidatorSite -> applyListsAndBroadcast"
+    },
+    {
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 638,
+      "name": "OverlayImpl::onManifests"
+    },
+    {
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2148,
+      "name": "PeerImp::onValidatorListMessage"
+    },
+    {
+      "file": "src/libxrpl/protocol/PublicKey.cpp",
+      "line": 224,
+      "name": "publicKeyType"
+    },
+    {
+      "file": "src/libxrpl/protocol/Sign.cpp",
+      "line": 48,
+      "name": "verify(STObject)"
+    }
+  ],
+  "hash_prefix_manifest": {
+    "file": "include/xrpl/protocol/HashPrefix.h",
+    "line": 84,
+    "value": "MAN\\0"
+  },
+  "key_types": {
+    "file": "include/xrpl/protocol/KeyType.h",
+    "line": 29,
+    "types": [
+      "secp256k1",
+      "ed25519"
+    ]
+  },
+  "list_dispositions": {
+    "file": "src/xrpld/app/misc/ValidatorList.h",
+    "line": 55,
+    "members": [
+      {
+        "explicit_value": "0",
+        "line": 57,
+        "name": "accepted"
+      },
+      {
+        "explicit_value": null,
+        "line": 60,
+        "name": "expired"
+      },
+      {
+        "explicit_value": null,
+        "line": 63,
+        "name": "pending"
+      },
+      {
+        "explicit_value": null,
+        "line": 66,
+        "name": "same_sequence"
+      },
+      {
+        "explicit_value": null,
+        "line": 69,
+        "name": "known_sequence"
+      },
+      {
+        "explicit_value": null,
+        "line": 72,
+        "name": "stale"
+      },
+      {
+        "explicit_value": null,
+        "line": 75,
+        "name": "untrusted"
+      },
+      {
+        "explicit_value": null,
+        "line": 78,
+        "name": "unsupported_version"
+      },
+      {
+        "explicit_value": null,
+        "line": 81,
+        "name": "invalid"
+      }
+    ]
+  },
+  "manifest_dispositions": {
+    "file": "src/xrpld/app/misc/Manifest.h",
+    "line": 217,
+    "members": [
+      {
+        "explicit_value": "0",
+        "line": 219,
+        "name": "accepted"
+      },
+      {
+        "explicit_value": null,
+        "line": 222,
+        "name": "stale"
+      },
+      {
+        "explicit_value": null,
+        "line": 225,
+        "name": "badMasterKey"
+      },
+      {
+        "explicit_value": null,
+        "line": 228,
+        "name": "badEphemeralKey"
+      },
+      {
+        "explicit_value": null,
+        "line": 231,
+        "name": "invalid"
+      },
+      {
+        "explicit_value": null,
+        "line": 234,
+        "name": "untrustedCapacity"
+      }
+    ]
+  },
+  "manifest_template": [
+    {
+      "field": "sfPublicKey",
+      "line": 62,
+      "style": "soeREQUIRED"
+    },
+    {
+      "field": "sfMasterSignature",
+      "line": 65,
+      "style": "soeREQUIRED"
+    },
+    {
+      "field": "sfSequence",
+      "line": 68,
+      "style": "soeREQUIRED"
+    },
+    {
+      "field": "sfVersion",
+      "line": 72,
+      "style": "soeDEFAULT"
+    },
+    {
+      "field": "sfDomain",
+      "line": 75,
+      "style": "soeOPTIONAL"
+    },
+    {
+      "field": "sfSigningPubKey",
+      "line": 78,
+      "style": "soeOPTIONAL"
+    },
+    {
+      "field": "sfSignature",
+      "line": 81,
+      "style": "soeOPTIONAL"
+    }
+  ],
+  "manifest_template_line": 59,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "publisher_statuses": {
+    "file": "src/xrpld/app/misc/ValidatorList.h",
+    "line": 87,
+    "members": [
+      {
+        "explicit_value": "0",
+        "line": 89,
+        "name": "available"
+      },
+      {
+        "explicit_value": null,
+        "line": 92,
+        "name": "expired"
+      },
+      {
+        "explicit_value": null,
+        "line": 95,
+        "name": "unavailable"
+      },
+      {
+        "explicit_value": null,
+        "line": 98,
+        "name": "revoked"
+      }
+    ]
+  },
+  "quorum": {
+    "effective_factor": "0.67",
+    "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+    "floor_factor": "0.6",
+    "floor_line": 1934,
+    "line": 1934,
+    "threshold_default_line": 210
+  },
+  "rate_limit_policies": {
+    "file": "src/xrpld/app/misc/Manifest.h",
+    "line": 265,
+    "members": [
+      {
+        "explicit_value": null,
+        "line": 267,
+        "name": "capped"
+      },
+      {
+        "explicit_value": null,
+        "line": 270,
+        "name": "uncapped"
+      }
+    ]
+  },
+  "sfields": {
+    "sfDomain": {
+      "code": 7,
+      "extra": "",
+      "line": 295,
+      "type": "VL"
+    },
+    "sfMasterSignature": {
+      "code": 18,
+      "extra": ", SField::sMD_Default, SField::notSigning",
+      "line": 307,
+      "type": "VL"
+    },
+    "sfPublicKey": {
+      "code": 1,
+      "extra": "",
+      "line": 289,
+      "type": "VL"
+    },
+    "sfSequence": {
+      "code": 4,
+      "extra": "",
+      "line": 70,
+      "type": "UINT32"
+    },
+    "sfSignature": {
+      "code": 6,
+      "extra": ", SField::sMD_Default, SField::notSigning",
+      "line": 294,
+      "type": "VL"
+    },
+    "sfSigningPubKey": {
+      "code": 3,
+      "extra": "",
+      "line": 291,
+      "type": "VL"
+    },
+    "sfVersion": {
+      "code": 16,
+      "extra": "",
+      "line": 58,
+      "type": "UINT16"
+    }
+  }
+}
